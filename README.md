@@ -8,6 +8,13 @@ This repository contains the shell components of KDE Plasma Mobile modified to r
 - **KWayland leftover stubbed**: Fixes the early-exit app model loading crash.
 - **XDG & D-Bus environment exports**: Correctly sets environment directories to register and display installed Android/Termux desktop shortcuts.
 
+## Prerequisites
+
+Before building and running Plasma Mobile, you must set up the base system:
+1. **Install KDE Plasma** inside Termux.
+2. **Set up Anland**: Follow the instructions at [anland-termux Releases](https://github.com/lfdevs/anland-termux/releases) to install and configure `anland` to run KDE Plasma.
+3. Once the base desktop environment runs, proceed with the compilation and launch steps below.
+
 ## Setup & Compilation
 
 Ensure you have the KDE compilation tools and dependencies installed in Termux, then run:
